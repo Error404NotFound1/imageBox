@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+imagebox/.venv/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS and editor files
+.DS_Store
+.vscode/
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# ImageBox runtime / cache data
+imagebox/**/__pycache__/
+imagebox/.pytest_cache/
+imagebox/.mypy_cache/
+imagebox/.ruff_cache/
+imagebox/build/
+imagebox/dist/
+imagebox/*.log
+
+# Generated outputs from prompt scripts
+generated_*.jpeg
+generated_*.jpg
+*_20*.png
+*_20*.jpeg
+*_20*.jpg
+*保存*.png
+*保存*.jpeg
+*保存*.jpg
